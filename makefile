@@ -2,7 +2,6 @@
 
 .PHONY: build
 .DEFAULT_GOAL := build
-
 MOD_NAME ?= `cat ./info.json | jq -r '.name'`
 MOD_VERSION ?= `cat ./info.json | jq -r '.version'`
 
@@ -10,7 +9,7 @@ build:
 	@echo Building New Package $(MOD_NAME)_$(MOD_VERSION)
 	@rm    -fr ./build
 	@mkdir -p  ./build
-	@rsync -av `pwd` `pwd`/build        \
+	@rsync -av `pwd`/* `pwd`/build/$(MOD_NAME)        \
         --exclude build                     \
         --exclude .git                      \
         --exclude .idea                     \
@@ -26,7 +25,7 @@ build:
         --exclude .zip                      \
         --exclude tmp.lua                   \
         --exclude temp
-	@cd ./build; zip -r9q modfile.zip *
+	@cd `pwd`/build; zip -r9q modfile.zip *
 	@mv `pwd`/build/modfile.zip `pwd`/../$(MOD_NAME)_$(MOD_VERSION).zip
 	@echo "It's ready"
 

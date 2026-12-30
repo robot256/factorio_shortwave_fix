@@ -488,7 +488,7 @@ commands.add_command("shortwave-dump", "Dump storage to log", function() log(ser
 commands.add_command("shortwave-debug", "Dump storage to console", function() game.print(serpent.block(storage)) end)
 
 
-require("__gvv__.gvv")()
+if script.active_mods["gvv"] then require("__gvv__.gvv")() end
 
 ------------------------------------------------------------------------------------
 --                    FIND LOCAL VARIABLES THAT ARE USED GLOBALLY                 --
