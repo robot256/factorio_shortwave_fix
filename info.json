@@ -1,8 +1,8 @@
 {
   "name": "shortwave_fix",
   "version": "0.5.3",
-  "factorio_version": "2.1",
-  "title": "Shortwave for 2.1",
+  "factorio_version": "2.0",
+  "title": "Shortwave for 2.0",
   "author": "robot256",
   "homepage": "https://github.com/robot256/factorio_shortwave_fix",
   "description": "Connect circuit networks via shortwave radio channels.",
