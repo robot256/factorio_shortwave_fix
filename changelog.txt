@@ -1,13 +1,19 @@
 ---------------------------------------------------------------------------------------------------
-Version: 0.5.4
-Date: 26. 12. 2025
+Version: 0.6.1
+Date: 31. 12. 2026
   Changes:
     - Allow rotation.
 ---------------------------------------------------------------------------------------------------
+Version: 0.6.0
+Date: 30. 12. 2026
+  Changes:
+    - Update for Factorio 2.1 (BETA: MIGRATION FROM 2.0 NOT TESTED YET).
+---------------------------------------------------------------------------------------------------
 Version: 0.5.3
-Date: XX. 07. 2025
+Date: 30. 12. 2026
   Changes:
     - Changed deprecated API call LuaPlayer::pipette_entity() to LuaPlayer::pipette() per 2.0.59 release notes.
+    - Updated translations from Crowdin.
 ---------------------------------------------------------------------------------------------------
 Version: 0.5.2
 Date: 25. 03. 2025

@@ -480,7 +480,7 @@ script.on_event(defines.events.on_player_pipette, function(event)
   local player = game.players[event.player_index]
   if event.item.name ==  "shortwave-port" then
     player.cursor_stack.clear()
-    player.pipette_entity(prototypes.entity["shortwave-radio"], event.quality)
+    player.pipette(prototypes.entity["shortwave-radio"], event.quality, true)
   end
 end)
 

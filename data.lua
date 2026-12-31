@@ -131,7 +131,7 @@ data:extend{
   {
     type = "recipe",
     name = "shortwave-radio",
-    category = "crafting",
+    categories = {"crafting"},
     subgroup = "circuit-network",
     enabled = false,
     icon = "__shortwave_fix__/graphics/radio-icon.png",
