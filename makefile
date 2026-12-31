@@ -19,11 +19,7 @@ build:
         --exclude publish_exclude.txt       \
         --exclude publish_mod.bat           \
         --exclude makefile                  \
-        --exclude blender                   \
-        --exclude cargo-ships-graphics      \
-        --exclude todo                      \
         --exclude .zip                      \
-        --exclude tmp.lua                   \
         --exclude temp
 	@cd `pwd`/build; zip -r9q modfile.zip *
 	@mv `pwd`/build/modfile.zip `pwd`/../$(MOD_NAME)_$(MOD_VERSION).zip
